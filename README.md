@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1980-find-unique-binary-string](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/1980-find-unique-binary-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0455-assign-cookies) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
