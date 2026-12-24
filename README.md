@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0874-walking-robot-simulation](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0874-walking-robot-simulation) |
 | [0875-koko-eating-bananas](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
 | [0931-minimum-falling-path-sum](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0997-find-the-town-judge) |
@@ -178,10 +179,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0455-assign-cookies) |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -288,4 +291,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0204-count-primes) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Akanksha-Bathla/LeetCodeProblemSet/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
